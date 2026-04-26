@@ -1,0 +1,3 @@
+"""
+SecureScope main package.
+"""
